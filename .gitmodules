@@ -1,0 +1,6 @@
+[submodule "payment"]
+	path = payment
+	url = https://github.com/utkarshsinghbhadauria001/payment.git
+[submodule "comment"]
+	path = comment
+	url = https://github.com/utkarshsinghbhadauria001/comment.git
